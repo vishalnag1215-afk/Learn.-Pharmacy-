@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PharmaLearn | D.Pharm & B.Pharm Notes PDF Download</title>
+  <meta name="description" content="Download best D.Pharm and B.Pharm study notes in Hindi and English. Pharmacognosy, HAP, Pharmaceutics and more."/>
+  <meta name="keywords" content="D Pharm notes, B Pharm notes, Pharmacognosy notes, HAP notes, pharmacy notes PDF Hindi English download"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://pharmalearn.com"/>
+  <meta property="og:title" content="PharmaLearn | D.Pharm & B.Pharm Notes"/>
+  <meta property="og:description" content="Best pharmacy notes in Hindi & English. Buy & get instant PDF on email!"/>
+  <meta property="og:type" content="website"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"PharmaLearn","url":"https://pharmalearn.com","description":"D.Pharm and B.Pharm study notes in Hindi and English"}</script>
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    :root{--green:#1a6b3c;--gl:#2d9e5f;--gp:#e8f5ee;--gold:#c8972a;--gold-l:#f0c85a;--dark:#0f1f17;--text:#1e2d24;--muted:#6b7f72;--white:#fff;--cbg:#f7fdf9;--border:#d4e8db}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+
+    nav{position:sticky;top:0;z-index:200;background:rgba(255,255,255,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:13px 22px;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:900;color:var(--green)}
+    .logo span{color:var(--gold)}
+    .nav-links{display:flex;gap:12px;list-style:none;align-items:center}
+    .nav-links a{text-decoration:none;color:var(--text);font-size:0.83rem;font-weight:500;transition:color 0.2s}
+    .nav-links a:hover{color:var(--green)}
+    .nav-cta{background:var(--green);color:white!important;padding:7px 15px;border-radius:50px}
+    .nav-admin{background:var(--gold);color:var(--dark)!important;padding:7px 15px;border-radius:50px;font-weight:700}
+
+    .hero{background:linear-gradient(135deg,#0f2318 0%,#1a6b3c 50%,#0f4d29 100%);color:white;padding:70px 24px 80px;text-align:center;position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:radial-gradient(circle,rgba(200,151,42,0.2),transparent 70%);border-radius:50%}
+    .hero-badge{display:inline-block;background:rgba(200,151,42,0.2);border:1px solid var(--gold-l);color:var(--gold-l);padding:5px 16px;border-radius:50px;font-size:0.78rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:20px}
+    .hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,5.5vw,3.1rem);font-weight:900;line-height:1.2;margin-bottom:12px}
+    .hero h1 span{color:var(--gold-l)}
+    .hero-sub{font-size:1rem;color:rgba(255,255,255,0.8);margin-bottom:6px}
+    .hero-sub2{font-size:0.9rem;color:rgba(255,255,255,0.55);margin-bottom:30px}
+    .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .btn-gold{background:var(--gold);color:var(--dark);padding:12px 26px;border-radius:50px;font-weight:700;font-size:0.93rem;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;display:inline-block}
+    .btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(200,151,42,0.4)}
+    .btn-ghost{background:rgba(255,255,255,0.1);color:white;padding:12px 26px;border-radius:50px;font-weight:600;font-size:0.93rem;text-decoration:none;border:1px solid rgba(255,255,255,0.3);display:inline-block}
+    .hero-stats{display:flex;justify-content:center;gap:28px;margin-top:44px;flex-wrap:wrap}
+    .stat{text-align:center}
+    .stat-n{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;color:var(--gold-l)}
+    .stat-l{font-size:0.78rem;color:rgba(255,255,255,0.55);margin-top:2px}
+
+    section{padding:56px 22px}
+    .sec-title{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,4vw,2.1rem);font-weight:900;text-align:center;color:var(--dark);margin-bottom:8px}
+    .sec-title span{color:var(--green)}
+    .sec-sub{text-align:center;color:var(--muted);font-size:0.92rem;margin-bottom:36px}
+
+    .tabs{display:flex;justify-content:center;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+    .tab-btn{padding:8px 18px;border-radius:50px;border:2px solid var(--border);background:white;color:var(--muted);font-weight:600;font-size:0.83rem;cursor:pointer;transition:all 0.2s}
+    .tab-btn.active{background:var(--green);border-color:var(--green);color:white}
+
+    /* NOTES GRID — NO LOCK, fully visible */
+    .notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:18px;max-width:1080px;margin:0 auto}
+    .note-card{background:var(--cbg);border:1px solid var(--border);border-radius:16px;padding:20px;transition:transform 0.2s,box-shadow 0.2s}
+    .note-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(26,107,60,0.11)}
+    .note-card::before{content:'';display:block;height:3px;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:3px;margin:-20px -20px 16px -20px;border-radius:16px 16px 0 0}
+    .card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
+    .cbadge{font-size:0.7rem;font-weight:700;padding:3px 9px;border-radius:50px;text-transform:uppercase;letter-spacing:0.5px;margin-right:3px}
+    .bd{background:#e8f5ee;color:var(--green)}
+    .bb{background:#fff8e6;color:var(--gold)}
+    .bl{background:#f0f0ff;color:#5555cc;font-size:0.65rem}
+    .card-icon{font-size:1.9rem}
+    .card-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:5px}
+    .card-desc{font-size:0.81rem;color:var(--muted);line-height:1.5;margin-bottom:14px}
+    /* PDF LOCKED badge — shows PDF is locked but card is fully visible */
+    .pdf-lock-bar{display:flex;align-items:center;gap:7px;background:#fff3e0;border:1px solid #f0c85a;border-radius:8px;padding:7px 12px;margin-bottom:12px;font-size:0.78rem;color:#7a5000;font-weight:600}
+    .card-footer{display:flex;justify-content:space-between;align-items:center}
+    .card-price{font-size:1.25rem;font-weight:700;color:var(--green)}
+    .btn-buy{background:var(--green);color:white;padding:8px 18px;border-radius:50px;font-size:0.83rem;font-weight:600;border:none;cursor:pointer;transition:background 0.2s}
+    .btn-buy:hover{background:var(--gl)}
+
+    .how-sec{background:var(--gp)}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;max-width:880px;margin:0 auto}
+    .step{text-align:center;padding:24px 18px;background:white;border-radius:16px;border:1px solid var(--border)}
+    .step-n{width:42px;height:42px;background:var(--green);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;margin:0 auto 12px}
+    .step h3{font-weight:700;font-size:0.95rem;margin-bottom:5px;color:var(--dark)}
+    .step p{font-size:0.82rem;color:var(--muted);line-height:1.5}
+
+    .pay-sec{background:linear-gradient(135deg,#0f2318,#1a6b3c);color:white;text-align:center}
+    .pay-sec .sec-title{color:white}
+    .pay-sec .sec-title span{color:var(--gold-l)}
+    .pay-sec .sec-sub{color:rgba(255,255,255,0.65)}
+    .pay-methods{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+    .pm{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:12px;padding:13px 18px;font-weight:600;font-size:0.88rem;min-width:105px}
+    .pm .pi{font-size:1.4rem;display:block;margin-bottom:5px}
+    .rzp-box{background:rgba(255,255,255,0.08);border:1px solid rgba(200,151,42,0.3);border-radius:16px;padding:22px;max-width:480px;margin:0 auto}
+    .rzp-box h3{color:var(--gold-l);font-size:1.05rem;margin-bottom:8px}
+    .rzp-box p{color:rgba(255,255,255,0.7);font-size:0.88rem;line-height:1.6}
+
+    /* GOOGLE GUIDE */
+    .google-sec{background:#f0f7ff}
+    .g-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:960px;margin:0 auto}
+    .g-step{background:white;border:1px solid #cce0ff;border-radius:14px;padding:22px}
+    .g-step-num{width:36px;height:36px;background:#4285f4;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.9rem;margin-bottom:12px}
+    .g-step h4{font-weight:700;font-size:0.95rem;color:var(--dark);margin-bottom:6px}
+    .g-step p{font-size:0.82rem;color:var(--muted);line-height:1.55}
+    .g-link{display:inline-block;margin-top:8px;background:#4285f4;color:white;padding:5px 14px;border-radius:20px;font-size:0.78rem;font-weight:600;text-decoration:none}
+    .g-highlight{background:linear-gradient(135deg,#4285f4,#34a853);color:white;border-radius:16px;padding:24px;max-width:700px;margin:28px auto 0;text-align:center}
+    .g-highlight h3{font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:8px}
+    .g-highlight p{font-size:0.88rem;line-height:1.6;opacity:0.9}
+
+    .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:880px;margin:0 auto}
+    .rev-card{background:var(--cbg);border:1px solid var(--border);border-radius:14px;padding:20px}
+    .stars{color:var(--gold);margin-bottom:8px}
+    .rev-txt{font-size:0.88rem;color:var(--text);line-height:1.6;margin-bottom:12px;font-style:italic}
+    .rev-name{font-weight:700;font-size:0.83rem;color:var(--green)}
+    .rev-info{font-size:0.75rem;color:var(--muted)}
+
+    footer{background:var(--dark);color:rgba(255,255,255,0.65);padding:38px 22px 22px;text-align:center}
+    .f-logo{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;color:white;margin-bottom:8px}
+    .f-logo span{color:var(--gold-l)}
+    .f-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:14px 0;list-style:none}
+    .f-links a{color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.82rem}
+    .f-links a:hover{color:var(--gold-l)}
+    .f-copy{font-size:0.75rem;color:rgba(255,255,255,0.35);margin-top:14px}
+
+    /* MODALS */
+    .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.62);z-index:999;align-items:center;justify-content:center;padding:18px}
+    .overlay.open{display:flex}
+    .modal{background:white;border-radius:20px;padding:26px 22px;max-width:440px;width:100%;position:relative;animation:pop 0.28s ease;max-height:92vh;overflow-y:auto}
+    @keyframes pop{from{transform:scale(0.9);opacity:0}to{transform:scale(1);opacity:1}}
+    .mc{position:absolute;top:13px;right:17px;font-size:1.3rem;cursor:pointer;color:var(--muted);background:none;border:none}
+    .modal h2{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--dark);margin-bottom:4px}
+    .m-price{font-size:1.7rem;font-weight:700;color:var(--green);margin-bottom:16px}
+    .mi{width:100%;padding:10px 13px;border:1px solid var(--border);border-radius:10px;font-size:0.91rem;margin-bottom:9px;font-family:'DM Sans',sans-serif;outline:none}
+    .mi:focus{border-color:var(--green)}
+    .btn-pay{width:100%;background:var(--green);color:white;padding:13px;border-radius:50px;font-size:0.97rem;font-weight:700;border:none;cursor:pointer;margin-top:4px}
+    .btn-pay:hover{background:var(--gl)}
+    .m-note{text-align:center;font-size:0.76rem;color:var(--muted);margin-top:9px}
+    .e-status{background:#e8f5ee;border:1px solid var(--green);border-radius:10px;padding:11px 14px;margin-top:10px;display:none;font-size:0.83rem;color:var(--dark)}
+
+    /* ADMIN */
+    .admin-sec{background:#0f2318;color:white;padding:48px 22px}
+    .admin-sec .sec-title{color:white}
+    .admin-sec .sec-title span{color:var(--gold-l)}
+    .admin-sec .sec-sub{color:rgba(255,255,255,0.55)}
+    .a-box{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:16px;padding:24px;max-width:620px;margin:0 auto 18px}
+    .a-box h3{font-size:0.97rem;font-weight:700;color:var(--gold-l);margin-bottom:14px}
+    .a-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:9px}
+    .ai{width:100%;padding:10px 13px;border:1px solid rgba(255,255,255,0.2);border-radius:10px;background:rgba(255,255,255,0.07);color:white;font-size:0.86rem;font-family:'DM Sans',sans-serif;outline:none}
+    .ai::placeholder{color:rgba(255,255,255,0.32)}
+    .ai:focus{border-color:var(--gold-l)}
+    .asel{width:100%;padding:10px 13px;border:1px solid rgba(255,255,255,0.2);border-radius:10px;background:#1a3a26;color:white;font-size:0.86rem;font-family:'DM Sans',sans-serif;outline:none}
+    .btn-add{width:100%;background:var(--gold);color:var(--dark);padding:12px;border-radius:50px;font-size:0.93rem;font-weight:700;border:none;cursor:pointer;margin-top:6px}
+    .btn-add:hover{opacity:0.9}
+    .a-login-wrap{max-width:320px;margin:0 auto;text-align:center}
+    .a-login-wrap p{color:rgba(255,255,255,0.55);margin-bottom:14px;font-size:0.88rem}
+    .suc{background:rgba(45,158,95,0.2);border:1px solid var(--gl);color:#7effc0;padding:9px 13px;border-radius:9px;font-size:0.81rem;margin-top:9px;display:none}
+    .a-note-row{display:flex;justify-content:space-between;align-items:center;padding:10px 13px;background:rgba(255,255,255,0.05);border-radius:9px;margin-bottom:6px;border:1px solid rgba(255,255,255,0.07)}
+    .ant{font-weight:600;color:white;font-size:0.83rem;margin-bottom:2px}
+    .anm{font-size:0.71rem;color:rgba(255,255,255,0.42)}
+    .btn-del{background:rgba(220,50,50,0.2);color:#ff9090;border:1px solid rgba(220,50,50,0.3);padding:4px 11px;border-radius:18px;font-size:0.73rem;cursor:pointer;font-weight:600}
+    .btn-del:hover{background:rgba(220,50,50,0.38)}
+    .setup-note{margin-top:11px;padding:11px;background:rgba(255,255,255,0.04);border-radius:8px;font-size:0.76rem;color:rgba(255,255,255,0.38);line-height:1.7}
+    .setup-note strong{color:var(--gold-l)}
+
+    @media(max-width:600px){
+      nav{padding:11px 14px}.nav-links{display:none}
+      .hero{padding:48px 14px 58px}section{padding:42px 14px}
+      .a-row{grid-template-columns:1fr}.modal{padding:20px 15px}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Pharma<span>Learn</span></div>
+  <ul class="nav-links">
+    <li><a href="#notes">Notes</a></li>
+    <li><a href="#how">How it Works</a></li>
+    <li><a href="#google-guide">Google</a></li>
+    <li><a href="#admin" class="nav-admin">⚙️ Admin</a></li>
+    <li><a href="#notes" class="nav-cta">Buy Notes</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">✦ India's Trusted Pharmacy Notes Platform</div>
+  <h1>D.Pharm & B.Pharm<br/><span>Notes in Hindi & English</span></h1>
+  <p class="hero-sub">Complete semester-wise study material for pharmacy students</p>
+  <p class="hero-sub2">फार्मेसी छात्रों के लिए सम्पूर्ण अध्ययन सामग्री — हिंदी और अंग्रेजी में</p>
+  <div class="hero-btns">
+    <a href="#notes" class="btn-gold">📚 Notes Dekhein</a>
+    <a href="#how" class="btn-ghost">How It Works →</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Students</div></div>
+    <div class="stat"><div class="stat-n">50+</div><div class="stat-l">PDF Notes</div></div>
+    <div class="stat"><div class="stat-n">4.9★</div><div class="stat-l">Rating</div></div>
+    <div class="stat"><div class="stat-n">2</div><div class="stat-l">Languages</div></div>
+  </div>
+</section>
+
+<!-- NOTES — fully visible, PDF locked until purchase -->
+<section id="notes">
+  <h2 class="sec-title">Our <span>Study Notes</span></h2>
+  <p class="sec-sub">📄 Subject aur description dekhein — PDF purchase ke baad email pe milega</p>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="filterNotes('all',this)">All Notes</button>
+    <button class="tab-btn" onclick="filterNotes('dpharm',this)">D.Pharm</button>
+    <button class="tab-btn" onclick="filterNotes('bpharm',this)">B.Pharm</button>
+    <button class="tab-btn" onclick="filterNotes('hindi',this)">हिंदी</button>
+    <button class="tab-btn" onclick="filterNotes('english',this)">English</button>
+  </div>
+  <div class="notes-grid" id="notesGrid"></div>
+</section>
+
+<section class="how-sec" id="how">
+  <h2 class="sec-title">How It <span>Works</span></h2>
+  <p class="sec-sub">4 simple steps | 4 आसान कदम</p>
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><h3>Notes Chuno</h3><p>Subject aur semester ke notes select karein — sab kuch clearly dikh raha hai</p></div>
+    <div class="step"><div class="step-n">2</div><h3>Pay Karein 💳</h3><p>UPI, Card, Net Banking se secure payment karein</p></div>
+    <div class="step"><div class="step-n">3</div><h3>PDF Email 📧</h3><p>Payment ke turant baad PDF automatically aapke email par aa jaata hai</p></div>
+    <div class="step"><div class="step-n">4</div><h3>Padho & Top Karo 🏆</h3><p>Notes padho aur exam mein best marks lao</p></div>
+  </div>
+</section>
+
+<section class="pay-sec" id="payment">
+  <h2 class="sec-title">Secure <span>Payment</span></h2>
+  <p class="sec-sub">All Indian payment methods accepted | सभी भुगतान विधियाँ स्वीकार</p>
+  <div class="pay-methods">
+    <div class="pm"><span class="pi">📱</span>UPI / GPay</div>
+    <div class="pm"><span class="pi">💳</span>Credit Card</div>
+    <div class="pm"><span class="pi">🏦</span>Net Banking</div>
+    <div class="pm"><span class="pi">📲</span>PhonePe</div>
+  </div>
+  <div class="rzp-box">
+    <h3>🔐 Razorpay + Auto Email Delivery</h3>
+    <p>Payment ke baad PDF <strong>automatically</strong> aapke email par bhej diya jaata hai — koi wait nahi! ⚡<br/><br/><strong>भुगतान के बाद PDF तुरंत email पर मिलेगा।</strong></p>
+  </div>
+</section>
+
+<!-- GOOGLE GUIDE -->
+<section class="google-sec" id="google-guide">
+  <h2 class="sec-title">Google Pe <span>Website Kaise Add Karein</span></h2>
+  <p class="sec-sub">Step-by-step FREE guide — phone se bhi ho jaata hai!</p>
+  <div class="g-steps">
+    <div class="g-step">
+      <div class="g-step-num">1</div>
+      <h4>🌐 Website Hosting Pe Upload Karein</h4>
+      <p>Pehle website live karni hogi.<br/><br/><strong>Hostinger.in</strong> pe jaao → Plan lo (₹99/month) → File Manager mein <em>index.html</em> upload karo → Domain lagao</p>
+      <a class="g-link" href="https://hostinger.in" target="_blank">Hostinger.in →</a>
+    </div>
+    <div class="g-step">
+      <div class="g-step-num">2</div>
+      <h4>🔍 Google Search Console</h4>
+      <p>Yeh FREE tool hai jo aapki website Google mein add karta hai.<br/><br/>
+      <strong>search.google.com/search-console</strong> → Gmail se login → "Add Property" pe click karo → Apna domain dalo</p>
+      <a class="g-link" href="https://search.google.com/search-console" target="_blank">Open Console →</a>
+    </div>
+    <div class="g-step">
+      <div class="g-step-num">3</div>
+      <h4>✅ Website Verify Karein</h4>
+      <p>Google ek <strong>meta tag</strong> dega — use apni website ki &lt;head&gt; mein paste karo → Save → Verify pe click karo.<br/><br/>Isse Google ko pata chalega website aapki hai.</p>
+    </div>
+    <div class="g-step">
+      <div class="g-step-num">4</div>
+      <h4>🗺️ Sitemap Submit Karein</h4>
+      <p>Search Console → <strong>Sitemaps</strong> section → type karo <em>sitemap.xml</em> → Submit<br/><br/>Sitemap Google ko aapke pages dikhaata hai taaki wo index kar sake.</p>
+    </div>
+    <div class="g-step">
+      <div class="g-step-num">5</div>
+      <h4>📋 URL Indexing Request</h4>
+      <p>Search Console → <strong>URL Inspection</strong> → Apna website address paste karo → <strong>"Request Indexing"</strong> click karo<br/><br/>⏳ 3-7 din mein Google pe dikhne lagega!</p>
+    </div>
+    <div class="g-step">
+      <div class="g-step-num">6</div>
+      <h4>📈 Jaldi Rank Karne ke Tips</h4>
+      <p>• WhatsApp pharmacy groups mein link share karo<br/>• Facebook pe pharmacy pages pe post karo<br/>• Title mein "D Pharm notes Hindi" likho<br/>• Regularly naye notes add karo<br/>• Google My Business bhi banao (free!)</p>
+    </div>
+  </div>
+  <div class="g-highlight">
+    <h3>⚡ Aapki Website Already SEO Ready Hai!</h3>
+    <p>Is website mein <strong>meta tags, keywords, schema markup</strong> sab already set hain. Bas Hostinger pe upload karo → Search Console mein submit karo → <strong>2-4 hafte</strong> mein Google pe dikhne lagogi!</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="sec-title">Student <span>Reviews</span></h2>
+  <p class="sec-sub">What our students say | छात्रों के विचार</p>
+  <div class="reviews">
+    <div class="rev-card"><div class="stars">★★★★★</div><p class="rev-txt">"Pharmacognosy ke notes ekdum clear hain. Exam mein 78% aaye!"</p><div class="rev-name">Priya Sharma</div><div class="rev-info">D.Pharm Student, Jaipur</div></div>
+    <div class="rev-card"><div class="stars">★★★★★</div><p class="rev-txt">"HAP notes bahut helpful the. PDF turant email pe mil gaya — amazing!"</p><div class="rev-name">Rahul Verma</div><div class="rev-info">B.Pharm 2nd Year, Lucknow</div></div>
+    <div class="rev-card"><div class="stars">★★★★☆</div><p class="rev-txt">"Bilkul clear notes, diagrams bhi hain. Email delivery bahut fast thi!"</p><div class="rev-name">Sneha Patel</div><div class="rev-info">D.Pharm Student, Surat</div></div>
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section class="admin-sec" id="admin">
+  <h2 class="sec-title">Admin <span>Panel</span></h2>
+  <p class="sec-sub">Sirf aapke liye | Notes add/remove karein, prices update karein</p>
+  <div id="adminLoginBox" class="a-box">
+    <div class="a-login-wrap">
+      <p>🔐 Admin password enter karein</p>
+      <input class="ai" type="password" id="adminPass" placeholder="Password" style="margin-bottom:12px"/>
+      <button class="btn-add" onclick="adminLogin()">Login →</button>
+      <p style="font-size:0.71rem;color:rgba(255,255,255,0.22);margin-top:10px">Default: admin123</p>
+    </div>
+  </div>
+  <div id="adminContent" style="display:none">
+    <div class="a-box">
+      <h3>➕ Naya Note Add Karein</h3>
+      <div class="a-row">
+        <input class="ai" type="text" id="noteTitle" placeholder="Subject Name"/>
+        <input class="ai" type="text" id="noteDesc" placeholder="Short description"/>
+      </div>
+      <div class="a-row" style="margin-top:9px">
+        <select class="asel" id="noteCourse"><option value="dpharm">D.Pharm</option><option value="bpharm">B.Pharm</option></select>
+        <select class="asel" id="noteLang"><option value="hindi">हिंदी</option><option value="english">English</option><option value="hindi english">Hindi+English</option></select>
+      </div>
+      <div class="a-row" style="margin-top:9px">
+        <input class="ai" type="number" id="notePrice" placeholder="Price ₹"/>
+        <input class="ai" type="text" id="noteIcon" placeholder="Emoji 🌿"/>
+      </div>
+      <input class="ai" type="url" id="notePdfLink" placeholder="PDF Google Drive share link" style="margin-top:9px;margin-bottom:0"/>
+      <div id="addSuc" class="suc">✅ Note add ho gaya!</div>
+      <button class="btn-add" onclick="addNote()">➕ Add Note</button>
+      <div style="margin-top:24px">
+        <h3>📋 Current Notes</h3>
+        <div id="adminList"></div>
+      </div>
+    </div>
+    <div class="a-box">
+      <h3>📧 Auto Email Setup (EmailJS — Free)</h3>
+      <input class="ai" type="text" id="ejsService" placeholder="EmailJS Service ID" style="margin-bottom:9px"/>
+      <input class="ai" type="text" id="ejsTemplate" placeholder="EmailJS Template ID" style="margin-bottom:9px"/>
+      <input class="ai" type="text" id="ejsKey" placeholder="EmailJS Public Key" style="margin-bottom:9px"/>
+      <div id="ejsSuc" class="suc">✅ Email config saved!</div>
+      <button class="btn-add" onclick="saveEmail()">💾 Save</button>
+      <div class="setup-note"><strong>Steps:</strong><br/>1. emailjs.com → free account → Gmail connect<br/>2. Template variables: to_name, to_email, subject_name, pdf_link, price<br/>3. IDs copy karke yahan paste karo ✅</div>
+    </div>
+    <div class="a-box">
+      <h3>💳 Razorpay Setup</h3>
+      <input class="ai" type="text" id="rzpKey" placeholder="Razorpay Key ID (rzp_live_...)" style="margin-bottom:9px"/>
+      <div id="rzpSuc" class="suc">✅ Razorpay key saved!</div>
+      <button class="btn-add" onclick="saveRzp()">💾 Save</button>
+      <div class="setup-note"><strong>Steps:</strong> razorpay.com → Dashboard → Settings → API Keys → Generate → Copy here</div>
+    </div>
+    <div class="a-box">
+      <h3>🔑 Password Change Karein</h3>
+      <input class="ai" type="password" id="newPass" placeholder="Naya password" style="margin-bottom:9px"/>
+      <div id="passSuc" class="suc">✅ Password changed!</div>
+      <button class="btn-add" onclick="changePass()">🔒 Change Password</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Pharma<span>Learn</span></div>
+  <p style="font-size:0.86rem;margin-bottom:4px">D.Pharm & B.Pharm Notes in Hindi & English</p>
+  <ul class="f-links">
+    <li><a href="#notes">Notes</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#google-guide">Google Guide</a></li>
+    <li><a href="mailto:support@pharmalearn.com">Contact</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+  </ul>
+  <div class="f-copy">© 2025 PharmaLearn.com — All rights reserved</div>
+</footer>
+
+<!-- BUY MODAL -->
+<div class="overlay" id="buyOverlay">
+  <div class="modal">
+    <button class="mc" onclick="closeBuy()">✕</button>
+    <h2 id="buyTitle">Buy Notes</h2>
+    <div class="m-price" id="buyPrice">₹99</div>
+    <div style="background:#fff8e6;border:1px solid var(--gold);border-radius:8px;padding:9px 13px;font-size:0.8rem;color:#7a5000;margin-bottom:12px">
+      🔒 PDF purchase ke baad automatically aapke email par bheja jaayega
+    </div>
+    <input class="mi" type="text" placeholder="Your Full Name / आपका नाम" id="bName"/>
+    <input class="mi" type="email" placeholder="Email address (PDF yahaan aayega) 📧" id="bEmail"/>
+    <input class="mi" type="tel" placeholder="Phone Number / फोन नंबर" id="bPhone"/>
+    <button class="btn-pay" onclick="doPay()">🔐 Pay via Razorpay</button>
+    <p class="m-note">✅ Secure payment | PDF email pe automatically aayega</p>
+    <div class="e-status" id="eStatus"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+const defaultNotes=[
+  {id:1,title:"D.Pharm — Pharmacognosy",desc:"जड़ी-बूटी और प्राकृतिक औषधियाँ | Natural drugs & herbal medicine — complete notes",course:"dpharm",lang:"hindi english",price:99,icon:"🌿",pdfLink:""},
+  {id:2,title:"D.Pharm — HAP (Human Anatomy & Physiology)",desc:"Human body systems, organs — complete notes in Hindi & English | शरीर रचना और क्रिया विज्ञान",course:"dpharm",lang:"hindi english",price:99,icon:"🫁",pdfLink:""},
+  {id:3,title:"D.Pharm — Pharmaceutics I & II",desc:"Dosage forms, dispensing, prescription writing — complete notes",course:"dpharm",lang:"hindi english",price:69,icon:"💊",pdfLink:""},
+  {id:4,title:"D.Pharm — Pharmacology & Toxicology",desc:"Drug actions, side effects, classification — complete notes | औषध विज्ञान",course:"dpharm",lang:"hindi english",price:69,icon:"🧪",pdfLink:""},
+  {id:5,title:"D.Pharm — Biochemistry & Clinical Pathology",desc:"Biomolecules, enzymes, metabolism — notes in Hindi & English | जैव रसायन",course:"dpharm",lang:"hindi english",price:69,icon:"⚗️",pdfLink:""},
+  {id:6,title:"D.Pharm — Health Education & Community Pharmacy",desc:"Community pharmacy, health education, drug store management",course:"dpharm",lang:"hindi english",price:69,icon:"🏥",pdfLink:""},
+  {id:7,title:"B.Pharm — Human Anatomy & Physiology (HAP)",desc:"Complete B.Pharm Sem 1 anatomy notes with diagrams | शरीर रचना विज्ञान",course:"bpharm",lang:"hindi english",price:99,icon:"🔬",pdfLink:""},
+  {id:8,title:"B.Pharm — Pharmacognosy & Phytochemistry",desc:"Natural drug sources, herbal medicines — complete notes | वनस्पति औषधि",course:"bpharm",lang:"hindi english",price:99,icon:"🌱",pdfLink:""},
+  {id:9,title:"B.Pharm — Pharmaceutical Chemistry",desc:"Organic & inorganic pharma chemistry — complete semester notes",course:"bpharm",lang:"hindi english",price:69,icon:"🧫",pdfLink:""},
+  {id:10,title:"B.Pharm — Pharmacology I & II",desc:"Drug mechanisms, classification, adverse effects — full notes",course:"bpharm",lang:"hindi english",price:69,icon:"💉",pdfLink:""},
+  {id:11,title:"B.Pharm — Pharmaceutics",desc:"Formulation, dosage forms, drug delivery systems — detailed notes",course:"bpharm",lang:"hindi english",price:69,icon:"🏭",pdfLink:""},
+  {id:12,title:"B.Pharm — Microbiology",desc:"Pharmaceutical microbiology, sterilization, vaccines — complete notes",course:"bpharm",lang:"hindi english",price:69,icon:"🦠",pdfLink:""},
+];
+
+function loadNotes(){const s=localStorage.getItem('pl_notes');return s?JSON.parse(s):JSON.parse(JSON.stringify(defaultNotes));}
+function saveNotes(n){localStorage.setItem('pl_notes',JSON.stringify(n));}
+function loadCfg(){const s=localStorage.getItem('pl_cfg');return s?JSON.parse(s):{ejs:'',ejt:'',ejk:'',rzp:''};}
+function saveCfg(c){localStorage.setItem('pl_cfg',JSON.stringify(c));}
+
+let notes=loadNotes(),cfg=loadCfg(),buyNote=null;
+
+function renderNotes(filter='all'){
+  const g=document.getElementById('notesGrid');
+  const list=filter==='all'?notes:notes.filter(n=>n.course===filter||n.lang.includes(filter));
+  if(!list.length){g.innerHTML=`<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:40px">No notes found.</div>`;return;}
+  g.innerHTML=list.map(n=>{
+    const ll=n.lang==='hindi'?'हिंदी':n.lang==='english'?'English':'Hindi+Eng';
+    return`<div class="note-card">
+      <div class="card-top">
+        <div>
+          <span class="cbadge ${n.course==='dpharm'?'bd':'bb'}">${n.course==='dpharm'?'D.Pharm':'B.Pharm'}</span>
+          <span class="cbadge bl">${ll}</span>
+        </div>
+        <span class="card-icon">${n.icon||'📄'}</span>
+      </div>
+      <div class="card-title">${n.title}</div>
+      <div class="card-desc">${n.desc}</div>
+      <div class="pdf-lock-bar">🔒 PDF — Purchase ke baad email pe milega</div>
+      <div class="card-footer">
+        <span class="card-price">₹${n.price}</span>
+        <button class="btn-buy" onclick="openBuy(${n.id})">🛒 Buy Now</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function filterNotes(cat,btn){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderNotes(cat);
+}
+
+function openBuy(id){
+  buyNote=notes.find(n=>n.id===id);
+  if(!buyNote)return;
+  document.getElementById('buyTitle').textContent=buyNote.title;
+  document.getElementById('buyPrice').textContent='₹'+buyNote.price;
+  ['bName','bEmail','bPhone'].forEach(i=>document.getElementById(i).value='');
+  document.getElementById('eStatus').style.display='none';
+  document.getElementById('buyOverlay').classList.add('open');
+}
+function closeBuy(){document.getElementById('buyOverlay').classList.remove('open');buyNote=null;}
+document.getElementById('buyOverlay').addEventListener('click',function(e){if(e.target===this)closeBuy();});
+
+function doPay(){
+  const name=document.getElementById('bName').value.trim();
+  const email=document.getElementById('bEmail').value.trim();
+  const phone=document.getElementById('bPhone').value.trim();
+  if(!name||!email||!phone){alert('⚠️ Sabhi details bharein!');return;}
+  if(!email.includes('@')){alert('⚠️ Valid email enter karein');return;}
+  if(cfg.rzp&&cfg.rzp.startsWith('rzp_')){
+    new Razorpay({
+      key:cfg.rzp,amount:buyNote.price*100,currency:'INR',
+      name:'PharmaLearn',description:buyNote.title,
+      prefill:{name,email,contact:phone},theme:{color:'#1a6b3c'},
+      handler:()=>sendEmail(name,email,buyNote)
+    }).open();
+  } else {
+    sendEmail(name,email,buyNote);
+  }
+}
+
+function sendEmail(name,email,note){
+  const el=document.getElementById('eStatus');
+  el.style.display='block';
+  if(cfg.ejk&&cfg.ejs&&cfg.ejt){
+    emailjs.init(cfg.ejk);
+    emailjs.send(cfg.ejs,cfg.ejt,{
+      to_name:name,to_email:email,
+      subject_name:note.title,
+      pdf_link:note.pdfLink||'PDF link coming soon',
+      price:'₹'+note.price
+    }).then(()=>{
+      el.innerHTML=`<strong>📧 PDF email bhej diya gaya!</strong><br/>${email} — inbox check karein 🎉`;
+    }).catch(()=>{
+      el.innerHTML=`<strong>✅ Payment successful!</strong><br/>⚠️ Email error — admin mein EmailJS check karein.`;
+    });
+  } else {
+    el.innerHTML=`<strong>✅ Order recorded!</strong><br/>📧 ${email}<br/>📄 ${note.title}<br/><small style="color:#888">Admin mein EmailJS setup karein for auto delivery.</small>`;
+  }
+}
+
+function adminLogin(){
+  const pass=document.getElementById('adminPass').value;
+  const saved=localStorage.getItem('pl_pass')||'admin123';
+  if(pass===saved){
+    document.getElementById('adminLoginBox').style.display='none';
+    document.getElementById('adminContent').style.display='block';
+    renderAdminList();
+    document.getElementById('ejsService').value=cfg.ejs||'';
+    document.getElementById('ejsTemplate').value=cfg.ejt||'';
+    document.getElementById('ejsKey').value=cfg.ejk||'';
+    document.getElementById('rzpKey').value=cfg.rzp||'';
+  } else {alert('❌ Wrong password!');}
+}
+
+function addNote(){
+  const title=document.getElementById('noteTitle').value.trim();
+  const desc=document.getElementById('noteDesc').value.trim();
+  const course=document.getElementById('noteCourse').value;
+  const lang=document.getElementById('noteLang').value;
+  const price=parseInt(document.getElementById('notePrice').value);
+  const icon=document.getElementById('noteIcon').value.trim()||'📄';
+  const pdfLink=document.getElementById('notePdfLink').value.trim();
+  if(!title||!price){alert('⚠️ Subject name aur price zaroori hai!');return;}
+  notes.push({id:Date.now(),title,desc,course,lang,price,icon,pdfLink});
+  saveNotes(notes);renderNotes();renderAdminList();
+  ['noteTitle','noteDesc','notePrice','noteIcon','notePdfLink'].forEach(i=>document.getElementById(i).value='');
+  const m=document.getElementById('addSuc');m.style.display='block';setTimeout(()=>m.style.display='none',3000);
+}
+
+function deleteNote(id){
+  if(!confirm('Delete karein?'))return;
+  notes=notes.filter(n=>n.id!==id);
+  saveNotes(notes);renderNotes();renderAdminList();
+}
+
+function renderAdminList(){
+  const l=document.getElementById('adminList');
+  if(!notes.length){l.innerHTML='<p style="color:rgba(255,255,255,0.4);font-size:0.83rem">Koi note nahi.</p>';return;}
+  l.innerHTML=notes.map(n=>`
+    <div class="a-note-row">
+      <div><div class="ant">${n.icon} ${n.title}</div>
+      <div class="anm">${n.course.toUpperCase()} | ${n.lang} | ₹${n.price} ${n.pdfLink?'| ✅ PDF set':'| ⚠️ PDF link missing'}</div></div>
+      <button class="btn-del" onclick="deleteNote(${n.id})">🗑 Delete</button>
+    </div>`).join('');
+}
+
+function saveEmail(){
+  cfg.ejs=document.getElementById('ejsService').value.trim();
+  cfg.ejt=document.getElementById('ejsTemplate').value.trim();
+  cfg.ejk=document.getElementById('ejsKey').value.trim();
+  saveCfg(cfg);showSuc('ejsSuc');
+}
+function saveRzp(){cfg.rzp=document.getElementById('rzpKey').value.trim();saveCfg(cfg);showSuc('rzpSuc');}
+function changePass(){
+  const p=document.getElementById('newPass').value;
+  if(!p){alert('Password empty nahi ho sakta!');return;}
+  localStorage.setItem('pl_pass',p);showSuc('passSuc');
+}
+function showSuc(id){const m=document.getElementById(id);m.style.display='block';setTimeout(()=>m.style.display='none',3000);}
+
+renderNotes();
+</script>
+</body>
+</html>
